@@ -41,14 +41,14 @@ _Recent pull requests in other people's repositories (auto-updated daily):_
 
 | Repo | Pull request | State | Updated |
 |---|---|---|---|
-| compos | [hotload: a backend that ignores keeps the daemon up](https://github.com/svs/compos/pull/20) | open | 2026-11-22 |
-| compos | [chat: agent-switch offers what the connector backend reported](https://github.com/svs/compos/pull/19) | open | 2026-11-22 |
+| compos | [hotload: a backend that ignores keeps the daemon up](https://github.com/svs/compos/pull/20) | **merged** | 2026-11-23 |
+| compos | [chat: agent-switch offers what the connector backend reported](https://github.com/svs/compos/pull/19) | **merged** | 2026-11-23 |
+| hermes-agent | [fix(caching): family-match @preset models on their resolved head model](https://github.com/NousResearch/hermes-agent/pull/158147) | open | 2026-11-23 |
 | hermes-agent | [fix(vision): read host files for plugin backends that declare uses_hos](https://github.com/NousResearch/hermes-agent/pull/158144) | open | 2026-11-21 |
 | hermes-agent | [fix(redact): treat Hermes-home credential stores as secret-file reads](https://github.com/NousResearch/hermes-agent/pull/158145) | open | 2026-11-20 |
 | hermes-agent | [fix(terminal): run the hardline floor even when force=True](https://github.com/NousResearch/hermes-agent/pull/158143) | open | 2026-11-20 |
 | smolagents | [DuckDuckGo parser: discard incomplete record when a new result starts](https://github.com/huggingface/smolagents/pull/3227) | open | 2026-11-20 |
 | smolagents | [Monitor: include PlanningStep tokens in monitor totals (Fixes #3187)](https://github.com/huggingface/smolagents/pull/3206) | **merged** | 2026-11-20 |
-| hermes-agent | [fix(caching): family-match @preset models on their resolved head model](https://github.com/NousResearch/hermes-agent/pull/158147) | open | 2026-11-20 |
 | hermes-agent | [docs(cron): correct the interrupted-run recovery paragraph](https://github.com/NousResearch/hermes-agent/pull/158146) | open | 2026-11-20 |
 | Trail-Code | [fix(lock): a dead pid loses its lock immediately, not after five minut](https://github.com/trailhq/Trail-Code/pull/861) | open | 2026-11-19 |
 | Trail-Code | [fix(upkeep): one background helper per window, not one per process (#8](https://github.com/trailhq/Trail-Code/pull/859) | open | 2026-11-19 |
