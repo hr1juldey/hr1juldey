@@ -14,6 +14,7 @@ The rest of this page is my own work. Everything linked is public and runnable.
 
 | Project | What it is | Status |
 |---|---|---|
+| [HistoGate](https://github.com/hr1juldey/histogate) | Stain-invariant 9-class colorectal H&E tissue classifier that refuses unfamiliar input instead of guessing — Beer-Lambert stain physics baked into training, k-NN familiarity gate, conformal prediction sets. Live public demo served from my own GPU, 2.5-min narrated walkthrough, and the three failed training runs are published in the repo. | shipped — [live demo](https://histogate.vercel.app) |
 | [ctx-gateway](https://github.com/hr1juldey/ctx-gateway) | The gateway pattern from my day job, rebuilt clean-room in public. Capability registry, per-task tool-subgraph routing, token budgets, failure isolation. Benchmark anyone can run: tool-definition payload, task success rate, p95 latency. Build log records what broke. | active — benchmark live, eval dataset in progress |
 | [VerifAI](https://github.com/hr1juldey/VerifAI) | Fraud detection with self-supervised representation learning (JEPA-class). Precision/recall gates, not vibes. | active |
 | [openpencil](https://github.com/hr1juldey/openpencil) | Open-source AI-native vector design tool — concurrent agent teams drawing on one live canvas. Design-as-code. | prototype |
@@ -58,7 +59,7 @@ _Recent pull requests in other people's repositories (auto-updated daily):_
 
 Medical and motion AI since 2019 — posture detection, gait analysis, joint loading on CMU motion-capture data. Agents and LLM systems since 2025. Along the way I trained small models (16–200 MB) for tool selection: shipped, measured, rolled back — below ~500 tools, deterministic routing wins on reward-to-effort. The rollback stays in the story because it was the measurement that mattered.
 
-**Currently:** training a tumor-detection model for a medical-imaging client, and building ctx-gateway's public eval dataset.
+**Currently:** shipped the tumor-detection model — [HistoGate](https://github.com/hr1juldey/histogate), public with its failure log — and building ctx-gateway's public eval dataset.
 
 **How I work:** every system gets a gate that can fail and a number that can be read. Measured, not felt.
 
