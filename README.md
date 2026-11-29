@@ -39,10 +39,10 @@ _Recent pull requests in other people's repositories (auto-updated daily):_
 
 | Repo | Pull request | State | Updated |
 |---|---|---|---|
+| smolagents | [DuckDuckGo parser: discard incomplete record when a new result starts](https://github.com/huggingface/smolagents/pull/3227) | open | 2026-11-29 |
 | hf-mcp-server | [hf_fs: reject '..' URI path segments at parse; classify upstream failu](https://github.com/huggingface/hf-mcp-server/pull/290) | **merged** | 2026-11-27 |
 | hermes-agent | [fix(vision): read host files for plugin backends that declare uses_hos](https://github.com/NousResearch/hermes-agent/pull/158144) | open | 2026-11-25 |
 | compos | [feat(connectors): declare the Hermes Agent in the connector catalog](https://github.com/svs/compos/pull/22) | open | 2026-11-24 |
-| smolagents | [DuckDuckGo parser: discard incomplete record when a new result starts](https://github.com/huggingface/smolagents/pull/3227) | open | 2026-11-24 |
 | tau | [Mid-run request transform for threshold compaction (#805)](https://github.com/huggingface/tau/pull/817) | open | 2026-11-24 |
 | compos | [hotload: a backend that ignores keeps the daemon up](https://github.com/svs/compos/pull/20) | **merged** | 2026-11-24 |
 | compos | [chat: agent-switch offers what the connector backend reported](https://github.com/svs/compos/pull/19) | **merged** | 2026-11-24 |
