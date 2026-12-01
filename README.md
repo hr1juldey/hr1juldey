@@ -39,6 +39,9 @@ _Recent pull requests in other people's repositories (auto-updated daily):_
 
 | Repo | Pull request | State | Updated |
 |---|---|---|---|
+| hermes-agent | [fix(redact): mask credential-shaped output regardless of producing com](https://github.com/NousResearch/hermes-agent/pull/162246) | open | 2026-12-01 |
+| hermes-agent | [docs(cron): correct the interrupted-run recovery paragraph](https://github.com/NousResearch/hermes-agent/pull/158146) | closed | 2026-12-01 |
+| hermes-agent | [fix(redact): honor backslash escapes in netrc credential tokens](https://github.com/NousResearch/hermes-agent/pull/159288) | open | 2026-12-01 |
 | smolagents | [DuckDuckGo parser: discard incomplete record when a new result starts](https://github.com/huggingface/smolagents/pull/3227) | open | 2026-11-29 |
 | hf-mcp-server | [hf_fs: reject '..' URI path segments at parse; classify upstream failu](https://github.com/huggingface/hf-mcp-server/pull/290) | **merged** | 2026-11-27 |
 | hermes-agent | [fix(vision): read host files for plugin backends that declare uses_hos](https://github.com/NousResearch/hermes-agent/pull/158144) | open | 2026-11-25 |
@@ -46,11 +49,8 @@ _Recent pull requests in other people's repositories (auto-updated daily):_
 | tau | [Mid-run request transform for threshold compaction (#805)](https://github.com/huggingface/tau/pull/817) | open | 2026-11-24 |
 | compos | [hotload: a backend that ignores keeps the daemon up](https://github.com/svs/compos/pull/20) | **merged** | 2026-11-24 |
 | compos | [chat: agent-switch offers what the connector backend reported](https://github.com/svs/compos/pull/19) | **merged** | 2026-11-24 |
-| hermes-agent | [fix(redact): honor backslash escapes in netrc credential tokens](https://github.com/NousResearch/hermes-agent/pull/159288) | open | 2026-11-23 |
 | hermes-agent | [fix(terminal): run the hardline floor even when force=True](https://github.com/NousResearch/hermes-agent/pull/158143) | closed | 2026-11-23 |
 | hermes-agent | [fix(caching): family-match @preset models on their resolved head model](https://github.com/NousResearch/hermes-agent/pull/158147) | open | 2026-11-23 |
-| hermes-agent | [fix(redact): treat Hermes-home credential stores as secret-file reads](https://github.com/NousResearch/hermes-agent/pull/158145) | open | 2026-11-20 |
-| smolagents | [Monitor: include PlanningStep tokens in monitor totals (Fixes #3187)](https://github.com/huggingface/smolagents/pull/3206) | **merged** | 2026-11-20 |
 <!--ACTIVITY:END-->
 
 ## Background
