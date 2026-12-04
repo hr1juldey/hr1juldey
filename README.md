@@ -39,8 +39,8 @@ _Recent pull requests in other people's repositories (auto-updated daily):_
 
 | Repo | Pull request | State | Updated |
 |---|---|---|---|
-| smolagents | [DuckDuckGo parser: discard incomplete record when a new result starts](https://github.com/huggingface/smolagents/pull/3227) | open | 2026-12-02 |
-| hermes-agent | [fix(desktop): idle-exit and supersede honor live background processes](https://github.com/NousResearch/hermes-agent/pull/162684) | open | 2026-12-02 |
+| hermes-agent | [fix(desktop): idle-exit and supersede honor live background processes](https://github.com/NousResearch/hermes-agent/pull/162684) | open | 2026-12-04 |
+| smolagents | [DuckDuckGo parser: discard incomplete record when a new result starts](https://github.com/huggingface/smolagents/pull/3227) | open | 2026-12-04 |
 | hermes-agent | [fix(redact): honor backslash escapes in netrc credential tokens](https://github.com/NousResearch/hermes-agent/pull/159288) | closed | 2026-12-02 |
 | hermes-agent | [fix(redact): mask credential-shaped output regardless of producing com](https://github.com/NousResearch/hermes-agent/pull/162246) | open | 2026-12-01 |
 | hermes-agent | [docs(cron): correct the interrupted-run recovery paragraph](https://github.com/NousResearch/hermes-agent/pull/158146) | closed | 2026-12-01 |
