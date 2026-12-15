@@ -41,18 +41,18 @@ _Recent pull requests in other people's repositories (auto-updated daily):_
 
 | Repo | Pull request | State | Updated |
 |---|---|---|---|
+| Trail-Code | [fix(upkeep): the home folder is not a repository — never refresh its w](https://github.com/trailhq/Trail-Code/pull/860) | open | 2026-12-15 |
+| Trail-Code | [feat(search): say what never made it into the index (#816)](https://github.com/trailhq/Trail-Code/pull/856) | open | 2026-12-15 |
+| Trail-Code | [fix(skills): the data-vs-run guard fires only on the words the shell r](https://github.com/trailhq/Trail-Code/pull/854) | open | 2026-12-15 |
+| Trail-Code | [fix(lock): a dead pid loses its lock immediately, not after five minut](https://github.com/trailhq/Trail-Code/pull/861) | open | 2026-12-15 |
+| Trail-Code | [fix(graph): a query rooted elsewhere never re-roots the graph (#438)](https://github.com/trailhq/Trail-Code/pull/857) | open | 2026-12-15 |
+| Trail-Code | [fix(skills): inert report text and quoted search/message data are word](https://github.com/trailhq/Trail-Code/pull/855) | open | 2026-12-15 |
+| Trail-Code | [fix(context): savings accumulator counts footers, not footers quoted a](https://github.com/trailhq/Trail-Code/pull/853) | open | 2026-12-15 |
+| Trail-Code | [fix(claude): statusline says "not built" at a built workspace root](https://github.com/trailhq/Trail-Code/pull/851) | open | 2026-12-15 |
+| Trail-Code | [fix(skills): a for word list only names the hook script; the body deci](https://github.com/trailhq/Trail-Code/pull/936) | open | 2026-12-15 |
+| Trail-Code | [fix(upkeep): one background helper per window, not one per process (#8](https://github.com/trailhq/Trail-Code/pull/859) | open | 2026-12-15 |
 | Trail-Code | [fix(claude): tool-savings PostToolUse matcher never matches MCP tools](https://github.com/trailhq/Trail-Code/pull/850) | **merged** | 2026-12-15 |
 | Trail-Code | [fix(search): grep and callers get the test handling #37 gave ask (#425](https://github.com/trailhq/Trail-Code/pull/862) | **merged** | 2026-12-15 |
-| Trail-Code | [fix(graph): repo map language label covers the generic tree-sitter tie](https://github.com/trailhq/Trail-Code/pull/852) | **merged** | 2026-12-15 |
-| Trail-Code | [fix(workspace): the parent stats.json carries the children totals (#43](https://github.com/trailhq/Trail-Code/pull/858) | **merged** | 2026-12-15 |
-| hermes-agent | [fix(desktop): idle-exit and supersede honor live background processes](https://github.com/NousResearch/hermes-agent/pull/162684) | open | 2026-12-07 |
-| hermes-agent | [fix(caching): family-match @preset models on their resolved head model](https://github.com/NousResearch/hermes-agent/pull/158147) | open | 2026-12-07 |
-| hermes-agent | [fix(vision): read host files for plugin backends that declare uses_hos](https://github.com/NousResearch/hermes-agent/pull/158144) | open | 2026-12-07 |
-| hermes-agent | [fix(redact): treat Hermes-home credential stores as secret-file reads](https://github.com/NousResearch/hermes-agent/pull/158145) | open | 2026-12-07 |
-| hermes-agent | [fix(redact): mask credential-shaped output regardless of producing com](https://github.com/NousResearch/hermes-agent/pull/162246) | open | 2026-12-07 |
-| smolagents | [DuckDuckGo parser: discard incomplete record when a new result starts](https://github.com/huggingface/smolagents/pull/3227) | open | 2026-12-04 |
-| hermes-agent | [fix(redact): honor backslash escapes in netrc credential tokens](https://github.com/NousResearch/hermes-agent/pull/159288) | closed | 2026-12-02 |
-| hermes-agent | [docs(cron): correct the interrupted-run recovery paragraph](https://github.com/NousResearch/hermes-agent/pull/158146) | closed | 2026-12-01 |
 <!--ACTIVITY:END-->
 
 ## Background
