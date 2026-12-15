@@ -41,6 +41,10 @@ _Recent pull requests in other people's repositories (auto-updated daily):_
 
 | Repo | Pull request | State | Updated |
 |---|---|---|---|
+| Trail-Code | [fix(claude): tool-savings PostToolUse matcher never matches MCP tools](https://github.com/trailhq/Trail-Code/pull/850) | **merged** | 2026-12-15 |
+| Trail-Code | [fix(search): grep and callers get the test handling #37 gave ask (#425](https://github.com/trailhq/Trail-Code/pull/862) | **merged** | 2026-12-15 |
+| Trail-Code | [fix(graph): repo map language label covers the generic tree-sitter tie](https://github.com/trailhq/Trail-Code/pull/852) | **merged** | 2026-12-15 |
+| Trail-Code | [fix(workspace): the parent stats.json carries the children totals (#43](https://github.com/trailhq/Trail-Code/pull/858) | **merged** | 2026-12-15 |
 | hermes-agent | [fix(desktop): idle-exit and supersede honor live background processes](https://github.com/NousResearch/hermes-agent/pull/162684) | open | 2026-12-07 |
 | hermes-agent | [fix(caching): family-match @preset models on their resolved head model](https://github.com/NousResearch/hermes-agent/pull/158147) | open | 2026-12-07 |
 | hermes-agent | [fix(vision): read host files for plugin backends that declare uses_hos](https://github.com/NousResearch/hermes-agent/pull/158144) | open | 2026-12-07 |
@@ -49,10 +53,6 @@ _Recent pull requests in other people's repositories (auto-updated daily):_
 | smolagents | [DuckDuckGo parser: discard incomplete record when a new result starts](https://github.com/huggingface/smolagents/pull/3227) | open | 2026-12-04 |
 | hermes-agent | [fix(redact): honor backslash escapes in netrc credential tokens](https://github.com/NousResearch/hermes-agent/pull/159288) | closed | 2026-12-02 |
 | hermes-agent | [docs(cron): correct the interrupted-run recovery paragraph](https://github.com/NousResearch/hermes-agent/pull/158146) | closed | 2026-12-01 |
-| hf-mcp-server | [hf_fs: reject '..' URI path segments at parse; classify upstream failu](https://github.com/huggingface/hf-mcp-server/pull/290) | **merged** | 2026-11-27 |
-| compos | [feat(connectors): declare the Hermes Agent in the connector catalog](https://github.com/svs/compos/pull/22) | open | 2026-11-24 |
-| tau | [Mid-run request transform for threshold compaction (#805)](https://github.com/huggingface/tau/pull/817) | open | 2026-11-24 |
-| compos | [hotload: a backend that ignores keeps the daemon up](https://github.com/svs/compos/pull/20) | **merged** | 2026-11-24 |
 <!--ACTIVITY:END-->
 
 ## Background
