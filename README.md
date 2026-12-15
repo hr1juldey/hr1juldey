@@ -1,7 +1,7 @@
 # Hrijul Dey
 
 ![Python](https://img.shields.io/badge/Python-production%20daily-3776AB?logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-13%20open%20PRs-3178C6?logo=typescript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-4%20merged%20%C2%B7%209%20in%20review-3178C6?logo=typescript&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-in%20production-8A2BE2)
 ![LLM systems](https://img.shields.io/badge/LLM%20systems-agent%20infra-FF6F00)
 ![Location](https://img.shields.io/badge/location-Thane%2C%20India%20%C2%B7%20remote-success)
@@ -27,13 +27,14 @@ Older and smaller experiments — AgentX, omen, mimicus, the DSPy compounding ag
 
 ## Upstream contributions
 
-I run these tools daily. When they break, I fix them where they live. Since mid-Nov 2026: **5 merged PRs across 5 repos**, more in review.
+I run these tools daily. When they break, I fix them where they live. Since mid-Nov 2026: **9 merged PRs across 5 repos**, more in review.
 
+- **trailhq/Trail-Code** (shared code memory for Claude Code, Cursor and Codex) — four **merged** on 15 Dec: [PR #850](https://github.com/trailhq/Trail-Code/pull/850) the Claude hook that counts token savings never matched MCP tool calls; [PR #852](https://github.com/trailhq/Trail-Code/pull/852) the repo map labeled a repository by the wrong language when its main language sits in the generic tree-sitter tier; [PR #858](https://github.com/trailhq/Trail-Code/pull/858) a workspace-mode build wrote an empty stats.json for the parent; [PR #862](https://github.com/trailhq/Trail-Code/pull/862) `grep` and `callers` returned test files as if they were source. Each closed its filed issue.
 - **huggingface/smolagents** — [PR #3206](https://github.com/huggingface/smolagents/pull/3206) **merged**: token accounting was skipping PlanningStep tokens; [parser PR #3227](https://github.com/huggingface/smolagents/pull/3227) open.
 - **huggingface/hf-mcp-server** — [PR #290](https://github.com/huggingface/hf-mcp-server/pull/290) **merged**: path-traversal hardening and upstream-failure classification.
 - **svs/compos** — [PR #19](https://github.com/svs/compos/pull/19), [PR #20](https://github.com/svs/compos/pull/20) **merged**: connector reporting, hotload daemon stability.
 - **CharMorph** (Blender) — [PR #2](https://github.com/seenbuklee/CharMorph/pull/2) **merged**: hair-fitting crash on Blender 5.x from NumPy 2's NEP-50 uint8 wraparound. Found it rigging characters on 5.2 daily, fixed it in the library.
-- **In review:** 13 Trail-Code PRs (MCP tool matching, search, guards — each tied to a filed issue), 5 [hermes-agent](https://github.com/NousResearch/hermes-agent) PRs (credential redaction, safety floor, caching — found by running the agent on itself daily), [tau #817](https://github.com/huggingface/tau/pull/817).
+- **In review:** 9 more Trail-Code PRs (upkeep, lock expiry, savings accounting, graph freshness — each tied to a filed issue), 5 [hermes-agent](https://github.com/NousResearch/hermes-agent) PRs (credential redaction, safety floor, caching — found by running the agent on itself daily), [tau #817](https://github.com/huggingface/tau/pull/817).
 
 <!--ACTIVITY:START-->
 _Recent pull requests in other people's repositories (auto-updated daily):_
