@@ -41,18 +41,18 @@ _Recent pull requests in other people's repositories (auto-updated daily):_
 
 | Repo | Pull request | State | Updated |
 |---|---|---|---|
-| Trail-Code | [fix(upkeep): the home folder is not a repository — never refresh its w](https://github.com/trailhq/Trail-Code/pull/860) | open | 2026-12-15 |
-| Trail-Code | [feat(search): say what never made it into the index (#816)](https://github.com/trailhq/Trail-Code/pull/856) | open | 2026-12-15 |
-| Trail-Code | [fix(skills): the data-vs-run guard fires only on the words the shell r](https://github.com/trailhq/Trail-Code/pull/854) | open | 2026-12-15 |
-| Trail-Code | [fix(lock): a dead pid loses its lock immediately, not after five minut](https://github.com/trailhq/Trail-Code/pull/861) | open | 2026-12-15 |
-| Trail-Code | [fix(graph): a query rooted elsewhere never re-roots the graph (#438)](https://github.com/trailhq/Trail-Code/pull/857) | open | 2026-12-15 |
-| Trail-Code | [fix(skills): inert report text and quoted search/message data are word](https://github.com/trailhq/Trail-Code/pull/855) | open | 2026-12-15 |
-| Trail-Code | [fix(context): savings accumulator counts footers, not footers quoted a](https://github.com/trailhq/Trail-Code/pull/853) | open | 2026-12-15 |
-| Trail-Code | [fix(claude): statusline says "not built" at a built workspace root](https://github.com/trailhq/Trail-Code/pull/851) | open | 2026-12-15 |
-| Trail-Code | [fix(skills): a for word list only names the hook script; the body deci](https://github.com/trailhq/Trail-Code/pull/936) | open | 2026-12-15 |
-| Trail-Code | [fix(upkeep): one background helper per window, not one per process (#8](https://github.com/trailhq/Trail-Code/pull/859) | open | 2026-12-15 |
-| Trail-Code | [fix(claude): tool-savings PostToolUse matcher never matches MCP tools](https://github.com/trailhq/Trail-Code/pull/850) | **merged** | 2026-12-15 |
-| Trail-Code | [fix(search): grep and callers get the test handling #37 gave ask (#425](https://github.com/trailhq/Trail-Code/pull/862) | **merged** | 2026-12-15 |
+| Trail-Code | [fix(lock): a dead pid loses its lock immediately, not after five minut](https://github.com/trailhq/Trail-Code/pull/861) | open | 2026-12-17 |
+| Trail-Code | [fix(upkeep): one background helper per window, not one per process (#8](https://github.com/trailhq/Trail-Code/pull/859) | open | 2026-12-17 |
+| Trail-Code | [fix(graph): a query rooted elsewhere never re-roots the graph (#438)](https://github.com/trailhq/Trail-Code/pull/857) | open | 2026-12-17 |
+| Trail-Code | [feat(search): say what never made it into the index (#816)](https://github.com/trailhq/Trail-Code/pull/856) | open | 2026-12-17 |
+| Trail-Code | [fix(skills): inert report text and quoted search/message data are word](https://github.com/trailhq/Trail-Code/pull/855) | open | 2026-12-17 |
+| Trail-Code | [fix(skills): the data-vs-run guard fires only on the words the shell r](https://github.com/trailhq/Trail-Code/pull/854) | open | 2026-12-17 |
+| Trail-Code | [fix(context): savings accumulator counts footers, not footers quoted a](https://github.com/trailhq/Trail-Code/pull/853) | open | 2026-12-17 |
+| spiderlily | [feat(pack-forge): open-access API-usage packs + live tool calls + engi](https://github.com/steamed-p0tato/spiderlily/pull/9) | **merged** | 2026-12-17 |
+| spiderlily | [chore(release): v0.3.0](https://github.com/steamed-p0tato/spiderlily/pull/8) | **merged** | 2026-12-17 |
+| Trail-Code | [fix(claude): statusline says "not built" at a built workspace root](https://github.com/trailhq/Trail-Code/pull/851) | closed | 2026-12-17 |
+| spiderlily | [feat(frontdoor): the payable product - one command, tier-0 in front of](https://github.com/steamed-p0tato/spiderlily/pull/7) | **merged** | 2026-12-17 |
+| spiderlily | [feat(gtm-bench): public-dataset benchmark (context-first post + Rust-c](https://github.com/steamed-p0tato/spiderlily/pull/6) | **merged** | 2026-12-17 |
 <!--ACTIVITY:END-->
 
 ## Background
