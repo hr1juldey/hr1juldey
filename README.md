@@ -41,6 +41,7 @@ _Recent pull requests in other people's repositories (auto-updated daily):_
 
 | Repo | Pull request | State | Updated |
 |---|---|---|---|
+| smolagents | [DuckDuckGo parser: discard incomplete record when a new result starts](https://github.com/huggingface/smolagents/pull/3227) | closed | 2026-12-20 |
 | spiderlily | [fix(engine+gtm-bench): substitution refusal + missing-keyword clusters](https://github.com/steamed-p0tato/spiderlily/pull/15) | **merged** | 2026-12-18 |
 | spiderlily | [fix(engine): support gate — lone mined misspellings are never correcti](https://github.com/steamed-p0tato/spiderlily/pull/14) | **merged** | 2026-12-18 |
 | spiderlily | [fix(gtm-bench): sup.cancel cluster — cancellation/policy keywords the ](https://github.com/steamed-p0tato/spiderlily/pull/13) | **merged** | 2026-12-18 |
@@ -52,7 +53,6 @@ _Recent pull requests in other people's repositories (auto-updated daily):_
 | Trail-Code | [feat(search): say what never made it into the index (#816)](https://github.com/trailhq/Trail-Code/pull/856) | open | 2026-12-17 |
 | Trail-Code | [fix(skills): inert report text and quoted search/message data are word](https://github.com/trailhq/Trail-Code/pull/855) | open | 2026-12-17 |
 | Trail-Code | [fix(skills): the data-vs-run guard fires only on the words the shell r](https://github.com/trailhq/Trail-Code/pull/854) | open | 2026-12-17 |
-| Trail-Code | [fix(context): savings accumulator counts footers, not footers quoted a](https://github.com/trailhq/Trail-Code/pull/853) | open | 2026-12-17 |
 <!--ACTIVITY:END-->
 
 ## Background
