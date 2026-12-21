@@ -41,18 +41,18 @@ _Recent pull requests in other people's repositories (auto-updated daily):_
 
 | Repo | Pull request | State | Updated |
 |---|---|---|---|
+| coffeehouse | [ci: run the e2e suites against a live relay (#79)](https://github.com/trailhq/coffeehouse/pull/274) | open | 2026-12-20 |
+| Trail-Code | [fix(skills): a for-in word list names without running, and quoted payl](https://github.com/trailhq/Trail-Code/pull/956) | open | 2026-12-20 |
+| coffeehouse | [fix(server): status says when the repo publishes a different coffeehou](https://github.com/trailhq/coffeehouse/pull/271) | open | 2026-12-20 |
+| Trail-Code | [Wiring intent is committed, and the PreToolUse budget survives a loade](https://github.com/trailhq/Trail-Code/pull/955) | open | 2026-12-20 |
+| Trail-Code | [Wiring writes keep the person's settings: atomic, and stripping ours n](https://github.com/trailhq/Trail-Code/pull/954) | open | 2026-12-20 |
+| coffeehouse | [A session's room follows the session, not the agent's shell](https://github.com/trailhq/coffeehouse/pull/270) | open | 2026-12-20 |
 | smolagents | [DuckDuckGo parser: discard incomplete record when a new result starts](https://github.com/huggingface/smolagents/pull/3227) | closed | 2026-12-20 |
 | spiderlily | [fix(engine+gtm-bench): substitution refusal + missing-keyword clusters](https://github.com/steamed-p0tato/spiderlily/pull/15) | **merged** | 2026-12-18 |
 | spiderlily | [fix(engine): support gate — lone mined misspellings are never correcti](https://github.com/steamed-p0tato/spiderlily/pull/14) | **merged** | 2026-12-18 |
 | spiderlily | [fix(gtm-bench): sup.cancel cluster — cancellation/policy keywords the ](https://github.com/steamed-p0tato/spiderlily/pull/13) | **merged** | 2026-12-18 |
 | spiderlily | [feat(engine): context-aware tiebreak — neighbor co-occurrence decides ](https://github.com/steamed-p0tato/spiderlily/pull/11) | **merged** | 2026-12-18 |
 | spiderlily | [feat(engine): typo tolerance v2 — alphanumeric corrections, compound s](https://github.com/steamed-p0tato/spiderlily/pull/10) | **merged** | 2026-12-18 |
-| Trail-Code | [fix(lock): a dead pid loses its lock immediately, not after five minut](https://github.com/trailhq/Trail-Code/pull/861) | open | 2026-12-17 |
-| Trail-Code | [fix(upkeep): one background helper per window, not one per process (#8](https://github.com/trailhq/Trail-Code/pull/859) | open | 2026-12-17 |
-| Trail-Code | [fix(graph): a query rooted elsewhere never re-roots the graph (#438)](https://github.com/trailhq/Trail-Code/pull/857) | open | 2026-12-17 |
-| Trail-Code | [feat(search): say what never made it into the index (#816)](https://github.com/trailhq/Trail-Code/pull/856) | open | 2026-12-17 |
-| Trail-Code | [fix(skills): inert report text and quoted search/message data are word](https://github.com/trailhq/Trail-Code/pull/855) | open | 2026-12-17 |
-| Trail-Code | [fix(skills): the data-vs-run guard fires only on the words the shell r](https://github.com/trailhq/Trail-Code/pull/854) | open | 2026-12-17 |
 <!--ACTIVITY:END-->
 
 ## Background
