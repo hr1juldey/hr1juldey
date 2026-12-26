@@ -41,6 +41,7 @@ _Recent pull requests in other people's repositories (auto-updated daily):_
 
 | Repo | Pull request | State | Updated |
 |---|---|---|---|
+| compos | [A fresh install opens on a cream reading page: the face from Blender's](https://github.com/svs/compos/pull/29) | open | 2026-12-26 |
 | coffeehouse | [ci: run the e2e suites against a live relay (#79)](https://github.com/trailhq/coffeehouse/pull/274) | open | 2026-12-20 |
 | Trail-Code | [fix(skills): a for-in word list names without running, and quoted payl](https://github.com/trailhq/Trail-Code/pull/956) | open | 2026-12-20 |
 | coffeehouse | [fix(server): status says when the repo publishes a different coffeehou](https://github.com/trailhq/coffeehouse/pull/271) | open | 2026-12-20 |
@@ -52,7 +53,6 @@ _Recent pull requests in other people's repositories (auto-updated daily):_
 | spiderlily | [fix(engine): support gate — lone mined misspellings are never correcti](https://github.com/steamed-p0tato/spiderlily/pull/14) | **merged** | 2026-12-18 |
 | spiderlily | [fix(gtm-bench): sup.cancel cluster — cancellation/policy keywords the ](https://github.com/steamed-p0tato/spiderlily/pull/13) | **merged** | 2026-12-18 |
 | spiderlily | [feat(engine): context-aware tiebreak — neighbor co-occurrence decides ](https://github.com/steamed-p0tato/spiderlily/pull/11) | **merged** | 2026-12-18 |
-| spiderlily | [feat(engine): typo tolerance v2 — alphanumeric corrections, compound s](https://github.com/steamed-p0tato/spiderlily/pull/10) | **merged** | 2026-12-18 |
 <!--ACTIVITY:END-->
 
 ## Background
