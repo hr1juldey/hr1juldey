@@ -41,7 +41,7 @@ _Recent pull requests in other people's repositories (auto-updated daily):_
 
 | Repo | Pull request | State | Updated |
 |---|---|---|---|
-| compos | [A fresh install opens on a cream reading page: the face from Blender's](https://github.com/svs/compos/pull/29) | open | 2026-12-26 |
+| compos | [theme, ui, setup: the default face from Blender's values, a Start room](https://github.com/svs/compos/pull/29) | open | 2026-12-26 |
 | coffeehouse | [ci: run the e2e suites against a live relay (#79)](https://github.com/trailhq/coffeehouse/pull/274) | open | 2026-12-20 |
 | Trail-Code | [fix(skills): a for-in word list names without running, and quoted payl](https://github.com/trailhq/Trail-Code/pull/956) | open | 2026-12-20 |
 | coffeehouse | [fix(server): status says when the repo publishes a different coffeehou](https://github.com/trailhq/coffeehouse/pull/271) | open | 2026-12-20 |
