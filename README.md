@@ -41,6 +41,9 @@ _Recent pull requests in other people's repositories (auto-updated daily):_
 
 | Repo | Pull request | State | Updated |
 |---|---|---|---|
+| CharMorph | [Agent control surface + MCP server: headless character build, morph, c](https://github.com/seenbuklee/CharMorph/pull/5) | open | 2026-12-30 |
+| CharMorph | [Re-apply NumPy 2 hair cnts cast on master (regressed in 6070388)](https://github.com/seenbuklee/CharMorph/pull/4) | **merged** | 2026-12-30 |
+| hermes-agent | [fix(redact): mask credential-shaped output regardless of producing com](https://github.com/NousResearch/hermes-agent/pull/162246) | closed | 2026-12-29 |
 | compos | [theme, ui, setup: the default face from Blender's values, a Start room](https://github.com/svs/compos/pull/29) | open | 2026-12-26 |
 | coffeehouse | [ci: run the e2e suites against a live relay (#79)](https://github.com/trailhq/coffeehouse/pull/274) | open | 2026-12-20 |
 | Trail-Code | [fix(skills): a for-in word list names without running, and quoted payl](https://github.com/trailhq/Trail-Code/pull/956) | open | 2026-12-20 |
@@ -50,9 +53,6 @@ _Recent pull requests in other people's repositories (auto-updated daily):_
 | coffeehouse | [A session's room follows the session, not the agent's shell](https://github.com/trailhq/coffeehouse/pull/270) | open | 2026-12-20 |
 | smolagents | [DuckDuckGo parser: discard incomplete record when a new result starts](https://github.com/huggingface/smolagents/pull/3227) | closed | 2026-12-20 |
 | spiderlily | [fix(engine+gtm-bench): substitution refusal + missing-keyword clusters](https://github.com/steamed-p0tato/spiderlily/pull/15) | **merged** | 2026-12-18 |
-| spiderlily | [fix(engine): support gate — lone mined misspellings are never correcti](https://github.com/steamed-p0tato/spiderlily/pull/14) | **merged** | 2026-12-18 |
-| spiderlily | [fix(gtm-bench): sup.cancel cluster — cancellation/policy keywords the ](https://github.com/steamed-p0tato/spiderlily/pull/13) | **merged** | 2026-12-18 |
-| spiderlily | [feat(engine): context-aware tiebreak — neighbor co-occurrence decides ](https://github.com/steamed-p0tato/spiderlily/pull/11) | **merged** | 2026-12-18 |
 <!--ACTIVITY:END-->
 
 ## Background
