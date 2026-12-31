@@ -41,7 +41,8 @@ _Recent pull requests in other people's repositories (auto-updated daily):_
 
 | Repo | Pull request | State | Updated |
 |---|---|---|---|
-| CharMorph | [Agent control surface + MCP server: headless character build, morph, c](https://github.com/seenbuklee/CharMorph/pull/5) | open | 2026-12-30 |
+| CharMorph | [Agent control surface + MCP server: headless character build, morph, c](https://github.com/seenbuklee/CharMorph/pull/5) | open | 2026-12-31 |
+| hermes-agent | [fix(redact): treat Hermes-home credential stores as secret-file reads](https://github.com/NousResearch/hermes-agent/pull/158145) | open | 2026-12-30 |
 | CharMorph | [Re-apply NumPy 2 hair cnts cast on master (regressed in 6070388)](https://github.com/seenbuklee/CharMorph/pull/4) | **merged** | 2026-12-30 |
 | hermes-agent | [fix(redact): mask credential-shaped output regardless of producing com](https://github.com/NousResearch/hermes-agent/pull/162246) | closed | 2026-12-29 |
 | compos | [theme, ui, setup: the default face from Blender's values, a Start room](https://github.com/svs/compos/pull/29) | open | 2026-12-26 |
@@ -52,7 +53,6 @@ _Recent pull requests in other people's repositories (auto-updated daily):_
 | Trail-Code | [Wiring writes keep the person's settings: atomic, and stripping ours n](https://github.com/trailhq/Trail-Code/pull/954) | open | 2026-12-20 |
 | coffeehouse | [A session's room follows the session, not the agent's shell](https://github.com/trailhq/coffeehouse/pull/270) | open | 2026-12-20 |
 | smolagents | [DuckDuckGo parser: discard incomplete record when a new result starts](https://github.com/huggingface/smolagents/pull/3227) | closed | 2026-12-20 |
-| spiderlily | [fix(engine+gtm-bench): substitution refusal + missing-keyword clusters](https://github.com/steamed-p0tato/spiderlily/pull/15) | **merged** | 2026-12-18 |
 <!--ACTIVITY:END-->
 
 ## Background
