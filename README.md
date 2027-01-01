@@ -41,6 +41,7 @@ _Recent pull requests in other people's repositories (auto-updated daily):_
 
 | Repo | Pull request | State | Updated |
 |---|---|---|---|
+| hermes-agent | [fix(caching): family-match @preset models on their resolved head model](https://github.com/NousResearch/hermes-agent/pull/158147) | open | 2026-12-31 |
 | CharMorph | [Agent control surface + MCP server: headless character build, morph, c](https://github.com/seenbuklee/CharMorph/pull/5) | open | 2026-12-31 |
 | hermes-agent | [fix(redact): treat Hermes-home credential stores as secret-file reads](https://github.com/NousResearch/hermes-agent/pull/158145) | open | 2026-12-30 |
 | CharMorph | [Re-apply NumPy 2 hair cnts cast on master (regressed in 6070388)](https://github.com/seenbuklee/CharMorph/pull/4) | **merged** | 2026-12-30 |
@@ -52,7 +53,6 @@ _Recent pull requests in other people's repositories (auto-updated daily):_
 | Trail-Code | [Wiring intent is committed, and the PreToolUse budget survives a loade](https://github.com/trailhq/Trail-Code/pull/955) | open | 2026-12-20 |
 | Trail-Code | [Wiring writes keep the person's settings: atomic, and stripping ours n](https://github.com/trailhq/Trail-Code/pull/954) | open | 2026-12-20 |
 | coffeehouse | [A session's room follows the session, not the agent's shell](https://github.com/trailhq/coffeehouse/pull/270) | open | 2026-12-20 |
-| smolagents | [DuckDuckGo parser: discard incomplete record when a new result starts](https://github.com/huggingface/smolagents/pull/3227) | closed | 2026-12-20 |
 <!--ACTIVITY:END-->
 
 ## Background
